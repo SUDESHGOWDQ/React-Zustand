@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "John D",
+      "email": "varun@gmail.com",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "age": 32,
+      "city": "Los Angeles"
+    },
+    {
+      "id": "4",
+      "name": "Alice Williams",
+      "email": "alice.williams@example.com",
+      "age": 30,
+      "city": "Houston"
+    },
+    {
+      "id": "5",
+      "name": "Charlie Brown",
+      "email": "charlie.brown@example.com",
+      "age": 27,
+      "city": "Phoenix"
+    },
+    {
+      "name": "Sudesh Gowda Md",
+      "email": "sudesh@gmail.com",
+      "id": "42d3"
+    }
+  ]
+}
